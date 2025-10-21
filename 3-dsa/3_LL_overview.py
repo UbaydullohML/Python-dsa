@@ -26,7 +26,7 @@ class LinkedList:
             print(temp.value)
             temp = temp.next
     
-    def pop(self, value):
+    def pop(self):
         if self.length == 0:
             return None
         temp = self.head
